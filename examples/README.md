@@ -2,7 +2,7 @@
 # HTTP port to bind the server (optional, default=8080)
 port: 8080
 # MIDI device path (required)
-device: /dev/snd/midiC3D1
+device: /dev/snd/midiC0D0
 # Button declaration (required: min=1, max=3)
 buttons:
     # Button mode one of: radio, toggle, click (required)

@@ -34,19 +34,21 @@ Enable virtual raw MIDI devices:
 
 ```sh
 ❯ sudo modprobe snd-virmidi
+# make it permanent
+❯ echo snd-virmidi | sudo tee /etc/modules-load.d/snd-virmidi.conf
 
 ❯ amidi -l
 Dir Device    Name
-IO  hw:3,0    Virtual Raw MIDI (16 subdevices)
-IO  hw:3,1    Virtual Raw MIDI (16 subdevices)
-IO  hw:3,2    Virtual Raw MIDI (16 subdevices)
-IO  hw:3,3    Virtual Raw MIDI (16 subdevices)
+IO  hw:0,0    Virtual Raw MIDI (16 subdevices)
+IO  hw:0,1    Virtual Raw MIDI (16 subdevices)
+IO  hw:0,2    Virtual Raw MIDI (16 subdevices)
+IO  hw:0,3    Virtual Raw MIDI (16 subdevices)
 
 ❯ ls -1 /dev/snd/midi*
-/dev/snd/midiC3D0
-/dev/snd/midiC3D1
-/dev/snd/midiC3D2
-/dev/snd/midiC3D3
+/dev/snd/midiC0D0
+/dev/snd/midiC0D1
+/dev/snd/midiC0D2
+/dev/snd/midiC0D3
 ```
 
 ## 📥 Installation
@@ -54,7 +56,7 @@ IO  hw:3,3    Virtual Raw MIDI (16 subdevices)
 Download the app to your `PATH` and make it executable:
 
 ```sh
-❯ curl -sL https://github.com/hedgieinsocks/stomp-phone/releases/download/v0.2.4/stomp-phone-v0.2.4-linux-x64 -o ~/.local/bin/stomp-phone
+❯ curl -sL https://github.com/hedgieinsocks/stomp-phone/releases/download/v0.2.6/stomp-phone-v0.2.6-linux-x64 -o ~/.local/bin/stomp-phone
 ❯ chmod u+x ~/.local/bin/stomp-phone
 ```
 
